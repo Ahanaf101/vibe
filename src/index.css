@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Custom theme variables for Restaurant using Tailwind v4 syntax */
+@theme {
+  --color-primary: #ea580c; /* orange-600 */
+  --color-primary-dark: #c2410c; /* orange-700 */
+  --color-dark: #0f172a; /* slate-900 */
+  --color-light: #f8fafc; /* slate-50 */
+  /* Remove default margins/paddings from inputs, buttons, etc. */
+}
+
+/* Base resets and global styles */
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: var(--color-light);
+  color: var(--color-dark);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
