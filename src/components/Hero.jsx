@@ -4,6 +4,7 @@ import gsap from 'gsap';
 const Hero = () => {
   const heroRef = useRef(null);
   const title1Ref = useRef(null);
+  
   const title2Ref = useRef(null);
   const title3Ref = useRef(null);
   const subtitleRef = useRef(null);
